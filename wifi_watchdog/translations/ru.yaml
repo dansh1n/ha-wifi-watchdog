@@ -1,0 +1,34 @@
+configuration:
+  interface:
+    name: Интерфейс Wi-Fi
+    description: Имя сетевого интерфейса, например wlan0.
+  connection_uuid:
+    name: UUID подключения
+    description: Обязательный UUID профиля NetworkManager.
+  gateway:
+    name: Шлюз
+    description: Обязательный IP-адрес шлюза.
+  check_interval:
+    name: Интервал проверки
+    description: Секунды между проверками связи.
+  failure_threshold:
+    name: Порог ошибок
+    description: Количество последовательных ошибок до восстановления.
+  recovery_cooldown:
+    name: Пауза восстановления
+    description: Секунды между циклами восстановления.
+  recovery_enabled:
+    name: Автоматическое восстановление
+    description: Включает восстановление; иначе только мониторинг.
+  heartbeat_interval:
+    name: Интервал записи состояния
+    description: Секунды между периодическими записями состояния.
+  startup_timeout:
+    name: Время ожидания запуска
+    description: Время ожидания готовности NetworkManager в секундах.
+  nm_restart_cooldown:
+    name: Интервал перезапуска NetworkManager
+    description: Минимальный интервал между перезапусками NetworkManager в секундах.
+  startup_grace_period:
+    name: Задержка запуска мониторинга
+    description: Секунды ожидания перед началом мониторинга.

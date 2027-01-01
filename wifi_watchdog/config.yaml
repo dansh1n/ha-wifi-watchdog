@@ -1,0 +1,36 @@
+name: Wi-Fi Watchdog
+version: "0.2.0"
+slug: wifi_watchdog
+description: Automatic Wi-Fi recovery for Home Assistant OS
+url: https://github.com/dansh1n/ha-wifi-watchdog
+arch:
+  - aarch64
+startup: system
+boot: manual
+init: false
+host_network: true
+host_dbus: true
+options:
+  interface: wlan0
+  connection_uuid: ""
+  gateway: ""
+  check_interval: 30
+  failure_threshold: 3
+  recovery_cooldown: 120
+  recovery_enabled: false
+  heartbeat_interval: 300
+  startup_timeout: 120
+  nm_restart_cooldown: 900
+  startup_grace_period: 60
+schema:
+  interface: str
+  connection_uuid: str
+  gateway: str
+  check_interval: int(10,300)
+  failure_threshold: int(1,10)
+  recovery_cooldown: int(30,600)
+  recovery_enabled: bool
+  heartbeat_interval: int(60,3600)
+  startup_timeout: int(30,300)
+  nm_restart_cooldown: int(300,3600)
+  startup_grace_period: int(0,300)

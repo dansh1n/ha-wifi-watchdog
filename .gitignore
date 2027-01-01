@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+*.bak
+*.log
+*.zip
+*.tar
+*.tar.gz
+.env
+.env.*
+options.json
+secrets.yaml
+__pycache__/

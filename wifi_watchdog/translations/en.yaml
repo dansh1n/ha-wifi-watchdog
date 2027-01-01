@@ -1,0 +1,34 @@
+configuration:
+  interface:
+    name: Wi-Fi interface
+    description: Network interface name, for example wlan0.
+  connection_uuid:
+    name: Connection UUID
+    description: Required NetworkManager connection profile UUID.
+  gateway:
+    name: Gateway
+    description: Required gateway IP address.
+  check_interval:
+    name: Check interval
+    description: Seconds between connectivity checks.
+  failure_threshold:
+    name: Failure threshold
+    description: Consecutive failed checks before recovery.
+  recovery_cooldown:
+    name: Recovery cooldown
+    description: Seconds between recovery cycles.
+  recovery_enabled:
+    name: Automatic recovery
+    description: Enable recovery actions; otherwise monitor only.
+  heartbeat_interval:
+    name: Heartbeat interval
+    description: Seconds between periodic status messages.
+  startup_timeout:
+    name: Startup timeout
+    description: NetworkManager readiness timeout in seconds.
+  nm_restart_cooldown:
+    name: NetworkManager restart cooldown
+    description: Minimum seconds between NetworkManager restarts.
+  startup_grace_period:
+    name: Startup grace period
+    description: Seconds to wait before monitoring starts.
